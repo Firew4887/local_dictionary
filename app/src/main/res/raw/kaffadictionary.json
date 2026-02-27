@@ -1,0 +1,234 @@
+[
+  {
+    "word": "Areddoo",
+    "phonetic": "/ቀን/day",
+    "meanings": [
+      {
+        "partOfSpeech": "Shigo/noun/ስም",
+        "definitions": [
+          {
+            "definition": "",
+            "example": ""
+          }
+        ],
+        "synonyms": ["Abboo"],
+        "antonyms": ["Xumo"]
+      }
+    ],
+    "origin": "Kaffinnono"
+  },
+  {
+    "word": "anamo",
+    "phonetic": "/ወንድ/male",
+    "meanings": [
+      {
+        "partOfSpeech": "ስም/Shigo/noun",
+        "definitions": [
+          {
+            "definition": "",
+            "example": ""
+          }
+        ],
+        "synonyms": [""],
+        "antonyms": []
+      }
+    ],
+    "origin": "Kaffinnono"
+  },
+  {
+  "word": "Aboo",
+  "phonetic": "/አባቴ/father",
+  "meanings": [
+    {
+      "partOfSpeech": "",
+      "definitions": [
+        {
+          "definition": "",
+          "example": ""
+        }
+      ],
+      "synonyms": [""],
+      "antonyms": [""]
+    }
+  ],
+    "origin": "Kaffinnono"
+},
+  {
+  "word": "bakko",
+  "phonetic": "/ዶሮ/hen",
+  "meanings": [
+    {
+      "partOfSpeech": "shigo/ስም/noun",
+      "definitions": [
+        {
+          "definition": "",
+          "example": ""
+        }
+      ],
+      "synonyms": [""],
+      "antonyms": [""]
+    }
+  ],
+    "origin": "Kaffinnono"
+},{
+  "word": "baarro",
+  "phonetic": "/በዓል/",
+  "meanings": [
+    {
+      "partOfSpeech": "noun",
+      "definitions": [
+        {
+          "definition": "",
+          "example": ""
+        }
+      ],
+      "synonyms": [""],
+      "antonyms": [""]
+    }
+  ],
+  "origin": "Kaffinnono"
+},
+  {
+    "word": "cinno",
+    "phonetic": "/həˈləʊ/",
+    "meanings": [
+      {
+        "partOfSpeech": "noun",
+        "definitions": [
+          {
+            "definition": "A common greeting in English",
+            "example": "Hello, how are you?"
+          }
+        ],
+        "synonyms": ["hi", "greetings"],
+        "antonyms": ["goodbye"]
+      }
+    ],
+    "origin": "Old English"
+  },{
+  "word": "cino",
+  "phonetic": "/ማየት/",
+  "meanings": [
+    {
+      "partOfSpeech": "ግስ/Shigo/verb",
+      "definitions": [
+        {
+          "definition": "",
+          "example": ""
+        }
+      ],
+      "synonyms": [""],
+      "antonyms": []
+    }
+  ],
+  "origin": "Old English"
+},
+  {
+    "word": "anamo",
+    "phonetic": "/ወንድ/",
+    "meanings": [
+      {
+        "partOfSpeech": "ስም/Shigo/noun",
+        "definitions": [
+          {
+            "definition": "",
+            "example": ""
+          }
+        ],
+        "synonyms": [""],
+        "antonyms": []
+      }
+    ],
+    "origin": "Old English"
+  },
+  {
+    "word": "anamo",
+    "phonetic": "/ወንድ/",
+    "meanings": [
+      {
+        "partOfSpeech": "ስም/Shigo/noun",
+        "definitions": [
+          {
+            "definition": "",
+            "example": ""
+          }
+        ],
+        "synonyms": [""],
+        "antonyms": []
+      }
+    ],
+    "origin": "Old English"
+  },
+  {
+    "word": "anamo",
+    "phonetic": "/ወንድ/",
+    "meanings": [
+      {
+        "partOfSpeech": "ስም/Shigo/noun",
+        "definitions": [
+          {
+            "definition": "",
+            "example": ""
+          }
+        ],
+        "synonyms": [""],
+        "antonyms": []
+      }
+    ],
+    "origin": "Old English"
+  },
+  {
+    "word": "anamo",
+    "phonetic": "/ወንድ/",
+    "meanings": [
+      {
+        "partOfSpeech": "ስም/Shigo/noun",
+        "definitions": [
+          {
+            "definition": "",
+            "example": ""
+          }
+        ],
+        "synonyms": [""],
+        "antonyms": []
+      }
+    ],
+    "origin": "Old English"
+  },
+  {
+    "word": "anamo",
+    "phonetic": "/ወንድ/",
+    "meanings": [
+      {
+        "partOfSpeech": "ስም/Shigo/noun",
+        "definitions": [
+          {
+            "definition": "",
+            "example": ""
+          }
+        ],
+        "synonyms": [""],
+        "antonyms": []
+      }
+    ],
+    "origin": "Old English"
+  }
+  ,{
+  "word": "Bongi",
+  "phonetic": "/ቦንጋ/",
+  "meanings": [
+    {
+      "partOfSpeech": "shigo/noun/ስም",
+      "definitions": [
+        {
+          "definition": "A capital city of south west Ethiopia",
+          "example": ""
+        }
+      ],
+      "synonyms": [""],
+      "antonyms": [""]
+    }
+  ],
+  "origin": "Old English"
+}
+]
